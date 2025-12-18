@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Workout Tracker</title>
+
+<style>
+/* Main Layout */
+.main {
+    margin-left: 240px;
+    padding: 30px;
+    background: #000;
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* Section Headings */
+.main h3 {
+    color: #2de2e6;
+    margin: 30px 0 15px;
+    letter-spacing: 1px;
+}
+
+/* Card */
+.card {
+    background: #0b0b0b;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 200, 200, 0.35);
+    margin-bottom: 20px;
+}
+
+/* Card Title */
+.card h2 {
+    color: #2de2e6;
+    margin-bottom: 20px;
+}
+
+/* Form Fields */
+.card input,
+.card select {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    background: #111;
+    border: 1px solid #2de2e6;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+}
+
+.card select option {
+    background: #111;
+    color: #fff;
+}
+
+/* Focus Effect */
+.card input:focus,
+.card select:focus {
+    outline: none;
+    border-color: #00ffff;
+    box-shadow: 0 0 8px rgba(0, 255, 255, 0.6);
+}
+
+/* Button */
+.card button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #00c9a7, #2de2e6);
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #000;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.card button:hover {
+    background: linear-gradient(135deg, #2de2e6, #00c9a7);
+    transform: translateY(-2px);
+}
+
+/* Workout History Cards */
+.history-card {
+    background: #0b0b0b;
+    padding: 18px;
+    border-left: 5px solid #2de2e6;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    box-shadow: 0 8px 18px rgba(0, 200, 200, 0.3);
+    color: #ddd;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main {
+        margin-left: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main {
+        margin-left: 0;
+        padding: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+{% include 'tracker/dashboard.html' %}
+
+<div class="main">
+
+    <div class="card">
+        <h2>Add Workout</h2>
+        <form method="post">
+            {% csrf_token %}
+            <input name="name" placeholder="Workout Name" required>
+
+            <select name="type" required>
+                <option value="">Select Workout Type</option>
+                <option>Cardio</option>
+                <option>Strength</option>
+                <option>Yoga</option>
+            </select>
+
+            <input name="duration" type="number" placeholder="Duration (minutes)" required>
+            <input name="calories" type="number" placeholder="Calories Burned" required>
+
+            <button type="submit">Add Workout</button>
+        </form>
+    </div>
+
+    <h3>Workout History</h3>
+
+    {% for w in workouts %}
+        <div class="history-card">
+            <strong>{{ w.name }}</strong> —
+            {{ w.type }} |
+            {{ w.duration }} min |
+            {{ w.calories }} kcal
+        </div>
+    {% empty %}
+        <p>No workouts logged yet.</p>
+    {% endfor %}
+
+</div>
+
+</body>
+</html>

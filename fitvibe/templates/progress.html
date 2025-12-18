@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Progress</title>
+<link rel="stylesheet" href="/static/tracker/css/style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="sidebar">...</div>
+<div class="main">
+<canvas id="weightChart"></canvas>
+
+
+<div class="card">
+<h3>BMI Calculator</h3>
+<input id="height" placeholder="Height cm">
+<input id="weight" placeholder="Weight kg">
+<button onclick="calculateBMI()">Calculate BMI</button>
+<p id="bmiResult"></p>
+</div>
+</div>
+
+
+<script>
+new Chart(document.getElementById('weightChart'),{
+type:'line',
+data:{labels:['Jan','Feb','Mar','Apr'],datasets:[{data:[72,70,68,66]}]}
+});
+</script>
+<script src="/static/tracker/js/script.js"></script>
+</body>
+</html>

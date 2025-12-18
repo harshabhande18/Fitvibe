@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VivahSetu – Register</title>
+
+<style>
+body{
+  margin:0;
+  font-family:'Poppins', sans-serif;
+  background:linear-gradient(180deg,#0d0b10,#1b1326);
+  color:#fff;
+}
+
+/* Header */
+header{
+  padding:18px;
+  text-align:center;
+  background:rgba(10,6,16,.9);
+}
+header a{
+  color:#f5c97a;
+  text-decoration:none;
+  font-size:22px;
+  font-weight:600;
+}
+
+/* Layout */
+.auth-wrap{
+  min-height:calc(100vh - 70px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+/* Card */
+.card{
+  background:rgba(255,255,255,.07);
+  backdrop-filter:blur(10px);
+  width:100%;
+  max-width:460px;
+  padding:35px;
+  border-radius:16px;
+  box-shadow:0 25px 60px rgba(0,0,0,.5);
+}
+
+.card h2{
+  text-align:center;
+  margin-bottom:8px;
+}
+.card p{
+  text-align:center;
+  color:#d1c7b3;
+  margin-bottom:25px;
+}
+
+/* Inputs */
+input{
+  width:100%;
+  padding:13px;
+  margin-bottom:14px;
+  background:#1a1324;
+  border:1px solid rgba(255,255,255,.15);
+  border-radius:8px;
+  color:#fff;
+  font-size:14px;
+}
+
+/* Checkbox */
+.checkbox{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:16px;
+  font-size:14px;
+  color:#d1c7b3;
+}
+.checkbox input{
+  width:auto;
+}
+
+/* Button */
+button{
+  width:100%;
+  padding:13px;
+  border:none;
+  border-radius:8px;
+  background:linear-gradient(135deg,#f5c97a,#e6a93d);
+  font-weight:700;
+  cursor:pointer;
+  font-size:15px;
+}
+
+/* Links */
+.links{
+  text-align:center;
+  margin-top:15px;
+}
+.links a{
+  color:#f5c97a;
+  text-decoration:none;
+  font-size:14px;
+}
+
+/* Responsive */
+@media(max-width:500px){
+  .card{margin:20px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="index.html">VivahSetu</a>
+</header>
+
+<div class="auth-wrap">
+  <div class="card">
+    <h2>Create Your Account</h2>
+    <p>Begin your journey towards a perfect match</p>
+
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="email" placeholder="Email Address" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+
+      <div class="checkbox">
+        <input type="checkbox" required>
+        <label>I confirm that the above details are correct</label>
+      </div>
+
+      <button type="submit">Confirm Registration</button>
+    </form>
+
+    <div class="links">
+      Already registered? <a href="login.html">Login here</a>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

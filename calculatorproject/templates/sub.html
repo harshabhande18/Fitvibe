@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Title</title>
+</head>
+<body>
+    <form action="" method="post">
+        {% csrf_token %}
+        Num 1 <input type='text' id='num1' name='num1' placeholder='Enter first number'><br>
+        Num 2 <input type='text' id='num2' name='num2' placeholder='Enter second number'><br>
+        <input type='submit' />
+        <h1>difference of {{n1}} and {{n2}} is: {{result}}</h1>
+    </form>    
+    <a href="{% url 'add' %}">Go To Add Page</a><br>
+    <a href="{% url 'home' %}">Go To Home Page</a>
+
+</body>
+</html> 

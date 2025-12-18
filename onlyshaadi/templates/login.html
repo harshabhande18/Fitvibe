@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VivahSetu – Login</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(180deg, #0d0b10, #1b1326);
+    color: #fff;
+}
+
+/* Header */
+header {
+    background: rgba(10, 6, 16, 0.9);
+    padding: 18px;
+    text-align: center;
+}
+header a {
+    color: #f5c97a;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* Auth Card */
+.auth-container {
+    min-height: calc(100vh - 70px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-box {
+    background: rgba(255,255,255,0.07);
+    backdrop-filter: blur(10px);
+    padding: 35px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 16px;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+}
+
+.auth-box h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.auth-box p {
+    text-align: center;
+    color: #d1c7b3;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 13px;
+    margin-bottom: 15px;
+    background: #1a1324;
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px;
+    color: #fff;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #f5c97a, #e6a93d);
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+/* Links */
+.auth-links {
+    text-align: center;
+    margin-top: 15px;
+}
+.auth-links a {
+    color: #f5c97a;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+    .auth-box {
+        margin: 20px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html">VivahSetu</a>
+</header>
+
+<div class="auth-container">
+    <div class="auth-box">
+        <h2>Welcome Back</h2>
+        <p>Login to continue your journey</p>
+
+        <form>
+            <input type="email" placeholder="Email Address" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Login</button>
+        </form>
+
+        <div class="auth-links">
+            <p>New here? <a href="% url 'register' %">Register now</a></p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

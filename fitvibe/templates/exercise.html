@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Exercises</title>
+
+<style>
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Layout */
+body {
+    background: #000;
+    color: #fff;
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar (same theme) */
+.sidebar {
+    width: 240px;
+    background: linear-gradient(180deg, #000, #0f3d3d);
+    padding: 25px 20px;
+    box-shadow: 5px 0 20px rgba(0, 200, 200, 0.3);
+}
+
+/* Main Content */
+.main {
+    margin-left: 240px;
+    padding: 30px;
+    width: calc(100% - 240px);
+}
+
+/* Page Heading */
+.main h2 {
+    color: #2de2e6;
+    margin-bottom: 25px;
+}
+
+/* Card Grid */
+.exercise-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+}
+
+/* Exercise Card */
+.card {
+    background: #0b0b0b;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 200, 200, 0.35);
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0, 200, 200, 0.5);
+}
+
+/* Card Title */
+.card h3 {
+    color: #2de2e6;
+    margin-bottom: 10px;
+}
+
+/* Card Text */
+.card p {
+    color: #ccc;
+    line-height: 1.6;
+}
+
+/* Badge */
+.badge {
+    display: inline-block;
+    padding: 6px 12px;
+    background: rgba(45, 226, 230, 0.15);
+    color: #2de2e6;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        width: 200px;
+    }
+    .main {
+        margin-left: 200px;
+    }
+}
+
+@media (max-width: 600px) {
+    body {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        height: auto;
+    }
+    .main {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <!-- Sidebar content here -->
+</div>
+
+<div class="main">
+    <h2>Exercise Library</h2>
+
+    <div class="exercise-grid">
+        <div class="card">
+            <span class="badge">Cardio</span>
+            <h3>Cardio Plan</h3>
+            <p>Running, Jump Rope, Cycling, Burpees</p>
+        </div>
+
+        <div class="card">
+            <span class="badge">Strength</span>
+            <h3>Strength Plan</h3>
+            <p>Push-ups, Squats, Lunges, Deadlifts</p>
+        </div>
+
+        <div class="card">
+            <span class="badge">Yoga</span>
+            <h3>Yoga Plan</h3>
+            <p>Surya Namaskar, Vrikshasana, Bhujangasana</p>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
